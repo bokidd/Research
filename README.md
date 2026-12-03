@@ -8,7 +8,7 @@ For Foundation grants (ABS Chair money), use the Foundation form to request trav
 
 Everything is "take this with a grain of salt". I have had different rules applied to me in different situations. EX: one federal grant used a 15% *de minimus* overhead/indirect rate with a MTDC Base and I've had another federal grant that required a 71% overhead/indirect rate with a S&W Base.  
   
-ALWAYS check claims made by HR and/or Office of Sponsored Programs I (Bob) have had the Office of Sponsored Programs explicitly state in a meeting that they recommended against a particular action because it resulted in a higher percentage of money for faculty but "was more work for them", I've had to call the Research Foundation directly to get them to overrule our OSP, and I've had HR make illegal requests of me "for documentation purposes". They're generally good people, but check their work.
+ALWAYS check claims made by HR and/or Office of Sponsored Programs. <!-- I (Bob) have had the Office of Sponsored Programs explicitly state in a meeting that they recommended against a particular action because it resulted in a higher percentage of money for faculty but "was more work for them", I've had to call the Research Foundation directly to get them to overrule our OSP, and I've had HR make illegal requests of me "for documentation purposes".--> They're generally good people, but check their work.
 
 **Foundation Money** (I have copies from AY 2025/26 but they were sent as attachments contact RF for latest):
 
