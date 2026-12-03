@@ -1,10 +1,12 @@
 # Research
-Landing page for research documentation for SUNY Maritime College (as I see it). Last update: 12/3/26
+Landing page for research documentation for SUNY Maritime College. Any additional input is welcome. I (Bob) am attempting to tag anything that's my personal input/perspective/help offers. If there are any additional folks who provide insight, please also tag with your name for similar items. Not necessary for facts/details/etc. Last update: 12/3/26
 
 **General Guidance**  
 For external grants (e.g. done through the RF), use the FSA form to request travel preapprovals  
 For SUNY grants, use the SUNY form to request travel preapprovals  
 For Foundation grants (ABS Chair money), use the Foundation form to request travel preapprovals  
+
+Everything is "take this with a grain of salt". I have had different rules applied to me in different situations. EX: one federal grant used a 15% *de minimus* overhead/indirect rate with a MTDC Base and I've had another federal grant that required a 71% overhead/indirect rate with a S&W Base.  
   
 ALWAYS check claims made by HR and/or Office of Sponsored Programs I (Bob) have had the Office of Sponsored Programs explicitly state in a meeting that they recommended against a particular action because it resulted in a higher percentage of money for faculty but "was more work for them", I've had to call the Research Foundation directly to get them to overrule our OSP, and I've had HR make illegal requests of me "for documentation purposes". They're generally good people, but check their work.
 
@@ -20,7 +22,7 @@ RF Contact as/of Spring 2026: Svitlana Korotash (skorotash@sunymaritime.edu)
 
 **NSF/Federal Grants:**
   
-Everything is "take this with a grain of salt". I have had different rules applied to me in different situations. EX: one federal grant used a 15% *de minimus* overhead/indirect rate with a MTDC Base and I've had another federal grant that required a 71% overhead/indirect rate with a S&W Base.
+The NSF Grant interface and process is tedious but not especially difficult. Follow instructions from the NSF and go from there. I (Bob) am happy to help
   
 Indirect Costs - Maritime college uses a Salary and Wages Base (S&W Base). Source here: https://www.rfsuny.org/media/rfsuny/rates/fringe-benefits/rate_facilities-administrative_rate.htm. Click into "Federal F&A Cost Rates Applied to Salary and Wage Base" for the latest PDF. Overhead rates are negotiated by SUNY. Ours are crazy high (71% as of 2027) but they are ONLY applied to wages. That's the difference between the Modified Total Direct Cost Base (MTDC Base) and the S&W Base. So our overhead rates are all the salaries * 71%. It does NOT include travel, equipment, materials, or fringe benefits. I want to emphasize that it does NOT include the fringe benefits because all the documentation you'll see for the MTDC includes that.
 
